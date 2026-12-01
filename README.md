@@ -11,9 +11,9 @@ Repo ini harus **Public** dengan nama `ct-umkm-<NIM>`, supaya dosen bisa membuka
 
 | | |
 |---|---|
-| NIM | `<isi: NIM>` |
-| Nama panggilan (opsional) | `<isi: boleh dikosongkan>` |
-| Repo | `https://github.com/<isi: username>/ct-umkm-<isi: NIM>` |
+| NIM | `<2312011015>` |
+| Nama panggilan (opsional) | `<Rifqotul>` |
+| Repo | `https://github.com/rifqotulqolbiah-ui/ct-umkm-23120110015>` |
 
 ## 2. Kasus
 
@@ -21,12 +21,13 @@ Salin dari bank studi kasus, lalu tulis ulang masalahnya dengan kalimatmu sendir
 
 | | |
 |---|---|
-| Nomor kasus | `<isi: nomor>` |
-| Jenis UMKM | `<isi: jenis UMKM dari bank kasus>` |
-| Kelompok kasus | `<isi: misalnya Antrean & status order>` |
-| Masalah utama (bank kasus) | `<isi: salin persis>` |
-| Masalah utama (kalimatku) | `<isi: satu kalimat yang menyebut siapa yang rugi dan kapan masalah itu terjadi>` |
-| Tantangan Bonus | `<isi: salin dari bank kasus>` |
+| Nomor kasus | `<10>` |
+| Jenis UMKM | `<Kos-kosan>` |
+| Kelompok kasus | `<Member, tagihan & loyalitas>` |
+| Masalah utama (bank kasus) | `<Tagihan bulanan & status bayar tidak rapi>` |
+| Masalah utama (kalimatku) | `<Kontrakan milik orang tua saya memiliki sekitar 6 penghuni dengan dua tipe
+unit (3 petak dan 1 petak) yang tarifnya berbeda. Pencatatan pembayaran sewa bulanan belum rapi, sehingga sulit memastikan siapa yang sudah lunas dan siapa yang belum, serta berapa tagihan yang seharusnya dibayar tiap unit>` |
+| Tantangan Bonus | `<Denda keterlambatan otomatis berdasarkan jumlah hari telat>` |
 
 ## 3. Data lapangan: rencana dan realisasi
 
