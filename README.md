@@ -48,7 +48,7 @@ Sumber dan izin: `Data berasal dari tiga narasumber yang terlibat langsung denga
 |---|---|---|
 | 1 | `Bulan lalu, siapa saja yang sudah bayar dan tanggal berapa? Dari mana ibu tahu?` | `Sudah bayar semua. Setiap penyewa tanggal bayarnya berbeda sesuai tanggal mereka masuk. Tahu hanya berdasarkan ingatan` |
 | 2 | `Kapan terakhir ada penghuni yang telat bayar?` | `Bulan lalu. Ketelatan pembayaran biasanya penyewa meminta seminggu waktu tambahan` |
-| 3 | `Waktu itu apa yang ibu lakukan, dan berapa hari sampai dibayar?` | `Yang dilakukan adalah menagih lewat WA karena sudah lewat tanggal bayar. Biasanya penyewa meminta waktu tidak lebih dari seminggu. Tapi kadang juga bisa lebih sesuai kondisi penyewa` |
+| 3 | `Waktu itu apa yang ibu lakukan, dan berapa hari sampai dibayar?` | `Yang dilakukan adalah menagih lewat WA. Biasanya penyewa meminta waktu tambahan seminggu, tapi kadang juga bisa lebih sesuai kondisi penyewa` |
 | 4 | `Pernah ibu lupa apakah seseorang sudah bayar? Kapan terakhir dan bagaimana menyelesaikannya?` | `Tidak pernah. Karena unit juga belum banyak jadi masih bisa dihapal manual` |
 | 5 | `Sekarang pembayaran dicatat di mana? Boleh saya lihat?` | `Saat ini hanya melalui ingatan dan tidak ada catatan resmi` |
 | 6 | `Sebulan terakhir, berapa kali ibu menagih penghuni?` | `Hanya sekali` |
