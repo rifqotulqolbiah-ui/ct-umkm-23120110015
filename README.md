@@ -21,35 +21,28 @@
 
 ## 3. Data lapangan: rencana dan realisasi
 
-Pilih satu jalur: **minimal 3 narasumber** atau **minimal 20 data transaksi**. Detail dan contoh ada di [`docs/01-data-lapangan.md`](docs/01-data-lapangan.md).
+Contoh pengisian [`docs/01-data-lapangan.md`](docs/01-data-lapangan.md).
 
 Jalur yang saya pilih: `narasumber`
 
-| Kode | Siapa (peran, tanpa nama) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
+| Kode | Siapa (Peran) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
 | N1 | `Pemilik dan Pengelola` | `UMKM sejenis kasus saya` | `tatap muka, PTS−4` | `belum` |
 | N2 | `Penghuni unit tipe 3 petak` | `Pelanggan` | `tatap muka, PTS-4` | `belum` |
 | N3 | `Penghuni unit 1 petak` | `Pelanggan` | `tatap muka, PTS-4` | `belum` |
 
-Sumber dan izin
+Sumber dan izin: `Data berasal dari tiga narasumber yang terlibat langsung dengan kontrakan petak keluarga saya (sekitar 6 penghuni, dua tipe unit): satu pengelola (N1) dan dua penghuni (N2 dan N3). Data diambil pada minggu PTS−4 lewat wawancara tatap muka dan chat WhatsApp. Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk tugas kuliah dan akan tampil di internet tanpa nama. Izin: ya (lisan). Nama, nomor HP, dan alamat narasumber tidak dicatat`
 
-`Data berasal dari tiga narasumber yang terlibat langsung dengan kontrakan petak
-keluarga saya (sekitar 6 penghuni, dua tipe unit): satu pengelola (N1) dan dua
-penghuni (N2 dan N3). Data diambil pada minggu PTS−4 lewat wawancara tatap muka
-dan chat WhatsApp. Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk
-tugas kuliah dan akan tampil di internet tanpa nama. Izin: ya (lisan). Nama,
-nomor HP, dan alamat narasumber tidak dicatat`
-
-### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)
+### 3A Narasumber
 
 #### N1
 
 | | |
 |---|---|
-| Peran | `<isi: misalnya pemilik, karyawan, pelanggan tetap>` |
-| Hubungan dengan kasus | `<isi: jenis usahanya dan kenapa relevan dengan kasusmu>` |
-| Cara dan lama | `<isi: tatap muka / telepon / chat, berapa menit>` |
-| Izin | `<isi: ya (lisan) / ya (tertulis di chat)>` |
+| Peran | `Pemilik dan pengelola` |
+| Hubungan dengan kasus | `Pemilik dan pengelola kontrakan petak dengan sekitar 6 penghuni dan dua tipe unit (3 petak dan 1 petak). Usahanya sejenis dengan kasus No. 10 (kos-kosan) dan menghadapi masalah yang sama, yaitu pencatatan tagihan dan status bayar` |
+| Cara dan lama | `Tatap muka. dengan durasi sekitar 15-20 menit` |
+| Izin | `ya (lisan)` |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
