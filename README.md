@@ -1,13 +1,6 @@
-# `<isi: nama UMKM>`: `<isi: judul singkat solusi, misalnya "Tiket Servis Digital">`
-
-> [!IMPORTANT]
-> **Isi saat kickoff, lalu jadikan commit pertama kamu.** Bagian yang wajib terisi di commit pertama: **1. Identitas**, **2. Kasus**, dan **3. Data lapangan** (kolom "Rencana" saja). Hapus setiap teks `<isi: ...>` seutuhnya (termasuk tanda `< >`), lalu tulis isianmu sendiri di tempatnya. Bagian lain diisi bertahap sesuai minggu di **Timeline**.
->
-> Kotak petunjuk seperti ini boleh kamu hapus setelah bagiannya terisi.
+# `Kontrakan Petak Keluarga: Pencatat Tagihan dan Status Bayar`
 
 ## 1. Identitas
-
-Repo ini harus **Public** dengan nama `ct-umkm-<NIM>`, supaya dosen bisa membukanya tanpa undangan. Nama lengkap tidak perlu ditulis di sini karena sudah ada di Edlink.
 
 | | |
 |---|---|
@@ -16,8 +9,6 @@ Repo ini harus **Public** dengan nama `ct-umkm-<NIM>`, supaya dosen bisa membuka
 | Repo | `https://github.com/rifqotulqolbiah-ui/ct-umkm-23120110015` |
 
 ## 2. Kasus
-
-Salin dari bank studi kasus, lalu tulis ulang masalahnya dengan kalimatmu sendiri.
 
 | | |
 |---|---|
