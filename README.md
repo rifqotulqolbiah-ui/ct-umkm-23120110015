@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| NIM | `2312011015` |
+| NIM | `23120110015` |
 | Nama panggilan (opsional) | `Rifqotul` |
 | Repo | `https://github.com/rifqotulqolbiah-ui/ct-umkm-23120110015` |
 
