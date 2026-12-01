@@ -31,7 +31,73 @@ Jalur yang saya pilih: `narasumber`
 | N2 | `Penghuni unit tipe 3 petak` | `Pelanggan` | `tatap muka, PTS-4` | `belum` |
 | N3 | `Penghuni unit 1 petak` | `Pelanggan` | `tatap muka, PTS-4` | `belum` |
 
-Kalau memilih jalur transaksi, isi satu baris saja: kode `T`, sumber catatan (misalnya buku nota pemilik), rencana pengambilan, realisasi.
+Sumber dan izin
+
+`Data berasal dari tiga narasumber yang terlibat langsung dengan kontrakan petak
+keluarga saya (sekitar 6 penghuni, dua tipe unit): satu pengelola (N1) dan dua
+penghuni (N2 dan N3). Data diambil pada minggu PTS−4 lewat wawancara tatap muka
+dan chat WhatsApp. Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk
+tugas kuliah dan akan tampil di internet tanpa nama. Izin: ya (lisan). Nama,
+nomor HP, dan alamat narasumber tidak dicatat`
+
+### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)
+
+#### N1
+
+| | |
+|---|---|
+| Peran | `<isi: misalnya pemilik, karyawan, pelanggan tetap>` |
+| Hubungan dengan kasus | `<isi: jenis usahanya dan kenapa relevan dengan kasusmu>` |
+| Cara dan lama | `<isi: tatap muka / telepon / chat, berapa menit>` |
+| Izin | `<isi: ya (lisan) / ya (tertulis di chat)>` |
+
+| No | Pertanyaan | Jawaban ringkas |
+|---|---|---|
+| 1 | `<isi>` | `<isi>` |
+| 2 | `<isi>` | `<isi>` |
+| 3 | `<isi>` | `<isi>` |
+| 4 | `<isi>` | `<isi>` |
+| 5 | `<isi>` | `<isi>` |
+
+Kutipan langsung: "`<isi>`"
+
+#### N2
+
+| | |
+|---|---|
+| Peran | `<isi>` |
+| Hubungan dengan kasus | `<isi>` |
+| Cara dan lama | `<isi>` |
+| Izin | `<isi>` |
+
+| No | Pertanyaan | Jawaban ringkas |
+|---|---|---|
+| 1 | `<isi>` | `<isi>` |
+| 2 | `<isi>` | `<isi>` |
+| 3 | `<isi>` | `<isi>` |
+| 4 | `<isi>` | `<isi>` |
+| 5 | `<isi>` | `<isi>` |
+
+Kutipan langsung: "`<isi>`"
+
+#### N3
+
+| | |
+|---|---|
+| Peran | `<isi>` |
+| Hubungan dengan kasus | `<isi>` |
+| Cara dan lama | `<isi>` |
+| Izin | `<isi>` |
+
+| No | Pertanyaan | Jawaban ringkas |
+|---|---|---|
+| 1 | `<isi>` | `<isi>` |
+| 2 | `<isi>` | `<isi>` |
+| 3 | `<isi>` | `<isi>` |
+| 4 | `<isi>` | `<isi>` |
+| 5 | `<isi>` | `<isi>` |
+
+Kutipan langsung: "`<isi>`"
 
 ## 4. Tautan
 
