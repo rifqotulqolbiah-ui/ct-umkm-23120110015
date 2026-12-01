@@ -31,7 +31,7 @@ Jalur yang saya pilih: `narasumber`
 | N2 | `Penghuni unit tipe 3 petak` | `Pelanggan` | `tatap muka, PTS-4` | `belum` |
 | N3 | `Penghuni unit 1 petak` | `Pelanggan` | `tatap muka, PTS-4` | `belum` |
 
-Sumber dan izin: `Data berasal dari tiga narasumber yang terlibat langsung dengan kontrakan petak keluarga saya (sekitar 6 penghuni, dua tipe unit): satu pengelola (N1) dan dua penghuni (N2 dan N3). Data diambil pada minggu PTS−4 lewat wawancara tatap muka dan chat WhatsApp. Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk tugas kuliah dan akan tampil di internet tanpa nama. Izin: ya (lisan). Nama, nomor HP, dan alamat narasumber tidak dicatat`
+Sumber dan izin: `Data berasal dari tiga narasumber yang terlibat langsung dengan kontrakan petak keluarga saya (sekitar 6 penghuni, dua tipe unit): satu pengelola (N1) dan dua penghuni (N2 dan N3). Data diambil pada minggu PTS−4 lewat wawancara tatap muka dan chat WhatsApp. Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk tugas kuliah dan akan tampil di internet tanpa nama. Izin dilakukan secara lisan. Nama, nomor HP, dan alamat narasumber tidak dicatat`
 
 ### 3A Narasumber
 
@@ -46,11 +46,12 @@ Sumber dan izin: `Data berasal dari tiga narasumber yang terlibat langsung denga
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | `Bulan lalu, siapa saja yang sudah bayar dan tanggal berapa? Dari mana ibu tahu?` | `"Udah bayar bulan kemaren mah." "Yang nyewa tanggal bayarnya beda-beda nyesuain tanggal dia masuk." "Dari ingetan aja taunya." Catatan: ` |
+| 2 | `Kapan terakhir ada penghuni yang telat bayar?` | `"Bulan kemaren ada masih yang telat." Bulan lalu. Ketelatan pembayaran penyewa meminta seminggu waktu tambahan` |
+| 3 | `Waktu itu apa yang ibu lakukan, dan berapa hari sampai dibayar?` | `Yang dilakukan adalah menagih lewat wa karena sudah lewat tanggal bayar. Biasanya penyewa meminta waktu tidak lebih dari seminggu. Tapi kadang juga bisa lebih sesuai kondisi penyewa` |
+| 4 | `Pernah ibu lupa apakah seseorang sudah bayar? Kapan terakhir dan bagaimana menyelesaikannya?` | `Tidak pernah. Karena unit juga belum banyak jadi masih bisa dihapal manual` |
+| 5 | `Sekarang pembayaran dicatat di mana? Boleh saya lihat?` | `Saat ini hanya melalui ingatan dan tidak ada catatan resmi` |
+| 6 | `Sebulan terakhir, berapa kali ibu menagih penghuni?` | `Hanya sekali` |
 
 Kutipan langsung: "`<isi>`"
 
