@@ -28,8 +28,8 @@ Jalur yang saya pilih: `narasumber`
 | Kode | Siapa (Peran) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
 | N1 | `Pemilik dan Pengelola` | `UMKM sejenis kasus saya` | `tatap muka, PTS−4` | `belum` |
-| N2 | `Penghuni unit tipe 3 petak` | `Pelanggan` | `tatap muka, PTS-4` | `belum` |
-| N3 | `Penghuni unit 1 petak` | `Pelanggan` | `tatap muka, PTS-4` | `belum` |
+| N2 | `Penghuni unit tipe 3 petak` | `Penghuni` | `tatap muka, PTS-4` | `belum` |
+| N3 | `Penghuni unit 1 petak` | `Penghuni` | `tatap muka, PTS-4` | `belum` |
 
 Sumber dan izin: `Data berasal dari tiga narasumber yang terlibat langsung dengan kontrakan petak keluarga saya (sekitar 6 penghuni, dua tipe unit): satu pengelola (N1) dan dua penghuni (N2 dan N3). Data diambil pada minggu PTS−4 lewat wawancara tatap muka dan chat WhatsApp. Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk tugas kuliah dan akan tampil di internet tanpa nama. Izin dilakukan secara lisan. Nama, nomor HP, dan alamat narasumber tidak dicatat`
 
@@ -59,18 +59,18 @@ Kutipan langsung: "`<isi>`"
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | `Penghuni` |
+| Hubungan dengan kasus | `Penghuni kontrakan petak 3 yang tagihannya belum tercatat rapi` |
+| Cara dan lama | `Tatap muka, durasi sekitar 15 menit` |
+| Izin | `ya (lisan)` |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | `Bulan lalu, kamu bayar tanggal berapa dan lewat apa (tunai atau transfer)?` | `<isi>` |
+| 2 | `Kapan terakhir kamu telat bayar atau lupa? Apa yang terjadi?` | `<isi>` |
+| 3 | `Pernah ada salah paham soal sudah bayar atau belum?` | `<isi>` |
+| 4 | `Setelah bayar, kamu dapat bukti apa?` | `<isi>` |
+| 5 | `Kapan terakhir pemilik menagih kamu, dan lewat apa?` | `<isi>` |
 
 Kutipan langsung: "`<isi>`"
 
@@ -78,18 +78,18 @@ Kutipan langsung: "`<isi>`"
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | `Penghuni` |
+| Hubungan dengan kasus | `Penghuni kontrakan petak 1 yang tagihannya belum tercatat rapi` |
+| Cara dan lama | `Tatap muka, durasi sekitar 15 menit` |
+| Izin | `ya (lisan)` |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | `Bulan lalu, kamu bayar tanggal berapa dan lewat apa (tunai atau transfer)?` | `<isi>` |
+| 2 | `Kapan terakhir kamu telat bayar atau lupa? Apa yang terjadi?` | `<isi>` |
+| 3 | `Pernah ada salah paham soal sudah bayar atau belum?` | `<isi>` |
+| 4 | `Setelah bayar, kamu dapat bukti apa?` | `<isi>` |
+| 5 | `Kapan terakhir pemilik menagih kamu, dan lewat apa?` | `<isi>` |
 
 Kutipan langsung: "`<isi>`"
 
