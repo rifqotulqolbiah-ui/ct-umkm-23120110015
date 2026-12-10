@@ -96,35 +96,36 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Kode | Fitur Wajib (sama dengan README bagian 5) |
 |---|---|
-| FW1 | `<isi>` |
-| FW2 | `<isi>` |
-| FW3 | `<isi>` |
+| FW1 | `Data kamar & penghuni` |
+| FW2 | `Tagihan bulanan` |
+| FW3 | `Status lunas/belum` |
 
 ### 5.2 Pohon masalah
 
-Ganti label di bawah ini. Tambah node sesuai kebutuhan; jumlah di kerangka ini adalah batas minimum.
-
 ```mermaid
 flowchart TD
-    R["isi: masalah utama dengan kalimatmu"]
-    R --> A["1. isi"]
-    R --> B["2. isi"]
-    R --> C["3. isi"]
-    A --> A1["1.1 isi"]
-    A --> A2["1.2 isi"]
-    A1 --> A11["1.1.1 isi"]
-    B --> B1["2.1 isi"]
-    B --> B2["2.2 isi"]
-    B1 --> B11["2.1.1 isi"]
-    C --> C1["3.1 isi"]
-    C --> C2["3.2 isi"]
-    C1 --> C11["3.1.1 isi"]
+    R["Pemilik kontrakan sulit memastikan unit mana yang sudah lunas dan belum lunas serta berapa tagihan yang seharusnya dibayar tiap unit, setiap kali tiba tanggal jatuh tempo sewa masing-masing unit itu mengikuti tanggal penyewa pertama masuk, karena pembayaran sewa tidak dicatat di buku atau nota."]
+    R --> A["1. Data unit dan penyewa"]
+    R --> B["2. Tagihan bulanan"]
+    R --> C["3. Penerimaan dan status pembayaran"]
+    A --> A1["1.1 Kenali tipe dan harga sewa tiap unit"]
+    A --> A2["1.2 Ketahui tanggal jatuh tempo tiap penyewa"]
+    A1 --> A11["1.1.1 Catat unit, tipe, harga sewa, penyewa, dan tanggal masuk (FW1)"]
+    B --> B1["2.1 Tentukan jumlah yang harus dibayar tiap unit"]
+    B --> B2["2.2 Ketahui unit mana yang sudah jatuh tempo"]
+    B1 --> B11["2.1.1 Buat tagihan bulanan dari harga sewa dan tanggal jatuh tempo (FW2)"]
+    C --> C1["3.1 Catat setiap uang sewa yang diterima, termasuk yang diterima anak pemilik"]
+    C --> C2["3.2 Tangani pembayaran telat dan pembayaran sebagian"]
+    C1 --> C11["3.1.1 Tandai tagihan sebagai lunas atau belum lunas (FW3)"]
+    C2 --> C21["3.2.1 Hitung denda dari jumlah hari telat (Bonus)"]
+    classDef fw fill:#e6f4ea,stroke:#1e7d32,color:#000
+    class A11,B11,C11,C21 fw
 ```
 
 ### 5.3 Bukti setiap cabang tingkat 1
 
 | Cabang tingkat 1 | Bukti dari `01` |
 |---|---|
-| 1. `<isi>` | `<isi: kode N atau T, dan kejadiannya>` |
-| 2. `<isi>` | `<isi>` |
-| 3. `<isi>` | `<isi>` |
+| 1. `Data unit dan penyewa` | `N1 no. 1: 6 unit, tipe 1 petak Rp500.000 dan 3 petak Rp1.000.000. N1 no. 2, N2 no. 1, N3 no. 1: tanggal bayar berbeda tiap penyewa (tanggal 3, 4, 28).` |
+| 2. `Tagihan bulanan` | `N1 no. 9: bulan lalu 1 dari 6 unit telat bayar. N1 no. 5: ada yang lewat seminggu dan hanya ditagih lewat WA. N2 no. 5, N3 no. 5: jumlah sewa tetap tiap bulan.` |
+| 3. `Penerimaan dan status pembayaran` | `N1 no. 3: status bayar hanya diingat, tanpa catatan. N1 no. 6 dan N2 no. 4: penyewa sudah bayar ke anak pemilik tapi masih ditagih. N1 no. 8: pembayaran sebagian tidak dicatat.` |

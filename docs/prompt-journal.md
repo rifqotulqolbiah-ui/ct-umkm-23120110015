@@ -146,7 +146,7 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Fase | Jumlah entri | Kesalahan AI dikoreksi (kode entri) | Pilar CT yang tercakup |
 |---|---|---|---|
-| PTS | `<isi>` | `<isi: misalnya J02, J03, J05>` | `<isi: anjuran 3 pilar atau lebih>` |
+| PTS | `2` | `J01, J02` | `Pattern Recognition, Decomposition` |
 | PAS | `<isi>` | `<isi>` | `<isi>` |
 
 ### Fase PTS
@@ -170,6 +170,24 @@ Salin blok di bawah ini untuk setiap entri. Nomori berurutan (J01, J02, dan sete
 **Koreksi & alasan:** `Sebagian besar pertanyaan bisa dipakai, tetapi pertanyaan N1 no. 7 menganggap tagihan bulanan bisa berisi listrik, air, atau sampah. Kenyataannya tagihan bulanan hanya uang sewa. Bukti: jawaban N1 no. 7 ("Listrik, air, dan sampah dulu masih bersama, sekarang sudah dibayar masing-masing penyewa") dan N3 no. 1 di docs/01-data-lapangan.md. Selain itu, jawaban N1 no. 4 belum memberi angka pasti, jadi saya menambah pertanyaan N1 no. 9 dan mendapat jawaban 1 dari 6 unit telat bayar bulan lalu. Koreksi akan dipakai di docs/03-pattern-abstraction.md: listrik, air, dan sampah masuk daftar 5.3 (yang sengaja diabaikan), dan tagihan di model data hanya berisi uang sewa.`
 
 **Pilar CT:** `Pattern Recognition`
+
+#### J02 · `Menyusun pohon masalah untuk docs/02`
+
+**Tanggal:** `10 Desember 2026`, minggu `PTS−3`
+
+**Tujuan:** `Mendapatkan pohon masalah Mermaid dan tabel bukti untuk docs/02-decomposition.md.`
+
+**Prompt:**
+
+> (tool AI: `Claude`) `selanjutkan mari susun pohon masalah yang sebelumnya sudah dijelaskan`
+
+**Ringkasan jawaban AI:** `AI menjelaskan konsep decomposition dan memberi pohon Mermaid dengan 3 cabang: data unit dan penyewa, tagihan bulanan, serta penerimaan dan status pembayaran. FW1, FW2, dan FW3 masing-masing ditandai di satu kotak, dan denda ditandai sebagai Bonus. AI juga memberi tabel bukti dengan kode N dari docs/01.`
+
+**Penilaian saya:** `kurang`
+
+**Koreksi & alasan:** `Kalimat akar di pohon buatan tidak sama dengan kalimat masalah utama di README bagian 2, karena ada bagian yang hilang. Padahal aturannya, kalimat akar harus sama dengan README. Bukti: bandingkan kotak akar di pohon dengan README bagian 2. Saya sudah mengganti kalimat akar dengan kalimat dari README di docs/02-decomposition.md bagian 5.2.`
+
+**Pilar CT:** `Decomposition`
 
 ### Fase PAS
 
