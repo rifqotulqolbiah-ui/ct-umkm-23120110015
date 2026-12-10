@@ -16,7 +16,7 @@
 | Jenis UMKM | `Kos-kosan` |
 | Kelompok kasus | `Member, tagihan & loyalitas` |
 | Masalah utama (bank kasus) | `Tagihan bulanan & status bayar tidak rapi` |
-| Masalah utama (kalimatku) | `Kontrakan milik orang tua saya memiliki sekitar 6 penghuni dengan dua tipeunit (3 petak dan 1 petak) yang tarifnya berbeda. Pencatatan pembayaran sewa bulanan belum rapi, sehingga sulit memastikan siapa yang sudah lunas dan siapa yang belum, serta berapa tagihan yang seharusnya dibayar tiap unit` |
+| Masalah utama (kalimatku) | `Masalah utama yang dialami adalah pencatatan sewa bulanan belum rapi dan belum tercatat lewat buku atau nota, sehingga sulit memastikan siapa yang sudah lunas dan belum lunas, serta berapa tagihan yang seharusnya dibayar tiap unit` |
 | Tantangan Bonus | `Denda keterlambatan otomatis berdasarkan jumlah hari telat` |
 
 ## 3. Data lapangan: rencana dan realisasi
