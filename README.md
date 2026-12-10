@@ -1,11 +1,11 @@
-# `Kontrakan Petak Keluarga: Pencatat Tagihan dan Status Bayar`
+# `Kontrakan Petak Bapak Asman: Pencatat Tagihan dan Status Bayar`
 
 ## 1. Identitas
 
 | | |
 |---|---|
 | NIM | `23120110015` |
-| Nama panggilan (opsional) | `Rifqotul` |
+| Nama panggilan (opsional) | `Rifqoh` |
 | Repo | `https://github.com/rifqotulqolbiah-ui/ct-umkm-23120110015` |
 
 ## 2. Kasus
