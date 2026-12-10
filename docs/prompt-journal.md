@@ -153,23 +153,23 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 Salin blok di bawah ini untuk setiap entri. Nomori berurutan (J01, J02, dan seterusnya) dan lanjutkan nomornya di fase PAS.
 
-#### J01 · `<isi: judul singkat>`
+#### J01 · `Menyusun pertanyaan wawancara untuk N1, N2, dan N3`
 
-**Tanggal:** `<isi>`, minggu `<isi: misalnya PTS−4>`
+**Tanggal:** `10 Desember 2026`, minggu `PTS−4`
 
-**Tujuan:** `<isi: apa yang ingin kamu dapatkan dan untuk file mana>`
+**Tujuan:** `Mendapatkan daftar pertanyaan wawancara yang sopan, tidak melanggar privasi, dan menanyakan kejadian nyata, untuk mengisi docs/01-data-lapangan.md.`
 
 **Prompt:**
 
-> (tool AI: `<isi>`) `<isi: salin persis>`
+> (tool AI: `Claude`) `tolong susunkan pertanyaan yang cocok dan tidak menyinggung serta tidak melanggar privasi tapi tetap on point, baik untuk n1 n2 dan n3`
 
-**Ringkasan jawaban AI:** `<isi: maksimal 5 kalimat>`
+**Ringkasan jawaban AI:** `AI memberi kalimat pembuka untuk meminta izin, 8 pertanyaan untuk pemilik (N1), dan 6 pertanyaan yang sama untuk dua penyewa (N2 dan N3). Pertanyaannya menanyakan kejadian yang sudah terjadi, misalnya pernah ditagih padahal sudah bayar. AI juga menyarankan tidak menanyakan alasan telat bayar dan tidak menyebut nama penghuni. Pertanyaan N1 no. 7 menanyakan apakah ada tagihan lain tiap bulan, seperti listrik, air, atau sampah.`
 
-**Penilaian saya:** `<isi: benar / salah / kurang>`
+**Penilaian saya:** `kurang`
 
-**Koreksi & alasan:** `<isi: jawaban yang benar, bukti pemeriksaan, dan file atau commit tempat koreksi dipakai>`
+**Koreksi & alasan:** `Sebagian besar pertanyaan bisa dipakai, tetapi pertanyaan N1 no. 7 menganggap tagihan bulanan bisa berisi listrik, air, atau sampah. Kenyataannya tagihan bulanan hanya uang sewa. Bukti: jawaban N1 no. 7 ("Listrik, air, dan sampah dulu masih bersama, sekarang sudah dibayar masing-masing penyewa") dan N3 no. 1 di docs/01-data-lapangan.md. Selain itu, jawaban N1 no. 4 belum memberi angka pasti, jadi saya menambah pertanyaan N1 no. 9 dan mendapat jawaban 1 dari 6 unit telat bayar bulan lalu. Koreksi akan dipakai di docs/03-pattern-abstraction.md: listrik, air, dan sampah masuk daftar 5.3 (yang sengaja diabaikan), dan tagihan di model data hanya berisi uang sewa.`
 
-**Pilar CT:** `<isi: Decomposition / Pattern Recognition / Abstraction / Algorithm Design / Evaluation>`
+**Pilar CT:** `Pattern Recognition`
 
 ### Fase PAS
 
