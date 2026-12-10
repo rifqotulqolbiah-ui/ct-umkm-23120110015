@@ -25,9 +25,9 @@ Jalur yang saya pilih: `narasumber`
 
 | Kode | Siapa (Peran) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
-| N1 | `Pemilik dan Pengelola` | `Pemilik kontrakan petak, usaha sewa bulanan sejenis kos-kosan yang menagih dan mencatat pembayaran` | `tatap muka, PTS−4` | `belum` |
-| N2 | `Penyewa unit` | `Penyewa unit 3 petak yang membayar sewa bulanan ke N1` | `tatap muka, PTS−4` | `belum` |
-| N3 | `Penyewa unit` | `Penyewa unit 1 petak yang membayar sewa bulanan ke N1` | `tatap muka, PTS−4` | `belum` |
+| N1 | `Pemilik dan Pengelola` | `Pemilik kontrakan petak, usaha sewa bulanan sejenis kos-kosan yang menagih dan mencatat pembayaran` | `tatap muka, PTS−4` | `Sudah` |
+| N2 | `Penyewa unit` | `Penyewa unit 3 petak yang membayar sewa bulanan ke N1` | `tatap muka, PTS−4` | `Sudah` |
+| N3 | `Penyewa unit` | `Penyewa unit 1 petak yang membayar sewa bulanan ke N1` | `tatap muka, PTS−4` | `Sudah` |
 
 ## 4. Tautan
 

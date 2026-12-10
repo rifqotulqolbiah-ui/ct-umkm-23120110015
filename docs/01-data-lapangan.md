@@ -139,11 +139,11 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 ### 5.1 Jalur yang dipilih
 
-`<isi: A (narasumber) atau B (transaksi)>`
+`A (narasumber)`
 
 ### 5.2 Sumber dan izin
 
-`<isi: dari mana data didapat, kapan secara relatif (misalnya PTS−4), bagaimana caranya, izin yang diberikan>`
+`Data didapat dari wawancara langsung dengan 3 narasumber pada minggu PTS−4. Narasumber yaitu pemilik dan pengelola kontrakan petak keluarga (N1), serta dua penyewa di kontrakan yang sama (N2 dan N3). Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk tugas kuliah dan ditulis di internet tanpa nama, nomor HP, atau alamat. Ketiganya memberi izin lisan`
 
 ### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)
 
@@ -151,90 +151,70 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | | |
 |---|---|
-| Peran | `<isi: misalnya pemilik, karyawan, pelanggan tetap>` |
-| Hubungan dengan kasus | `<isi: jenis usahanya dan kenapa relevan dengan kasusmu>` |
-| Cara dan lama | `<isi: tatap muka / telepon / chat, berapa menit>` |
-| Izin | `<isi: ya (lisan) / ya (tertulis di chat)>` |
+| Peran | `Pemilik dan pengelola kontrakan petak` |
+| Hubungan dengan kasus | `Pemilik usaha sewa bulanan sejenis kos-kosan yang menagih dan mengingat pembayaran semua unit` |
+| Cara dan lama | `tatap muka, 20 menit` |
+| Izin | `ya (lisan)` |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | `Saat ini ada berapa unit yang disewakan, tipe apa saja, dan berapa sewa per bulan tiap tipe?` | `Ada 6 unit. Tipe 1 petak Rp500.000 per bulan, tipe 3 petak Rp1.000.000 per bulan.` |
+| 2 | `Sekarang unit-unit itu jatuh temponya tanggal berapa saja?` | `Tanggal bayar tiap penyewa berbeda, mengikuti tanggal masuk: ada di awal bulan (tanggal 3), di tengah bulan, dan di akhir bulan (tanggal 28).` |
+| 3 | `Kalau ada penyewa yang membayar, biasanya dicatat atau diingat dengan cara apa?` | `Hanya diingat. Tidak ada catatan atau kuitansi. Kadang terlihat dari chat WA, tetapi hanya untuk penyewa yang punya WA.` |
+| 4 | `Bulan lalu, berapa yang bayar tepat di tanggalnya dan berapa yang lewat?` | `Kebanyakan tepat waktu walaupun tetap ada penyewa yang suka telat, sehingga harus ditanya dulu dan telatnya paling cepat 2 sampai 3 hari.` |
+| 5 | `Yang paling lama lewat dari jatuh tempo bulan lalu berapa hari, dan apa yang dilakukan?` | `Bulan lalu ada yang sudah lewat seminggu belum bayar. Hanya ditagih lewat WA.` |
+| 6 | `Kapan terakhir ragu apakah satu unit sudah bayar atau belum?` | `Penyewa membayar ke anak pemilik, lalu anak pemilik lupa memberi tahu. Penyewa ditagih lagi, padahal sudah bayar; pemilik harus menanyakan ke anaknya dulu.` |
+| 7 | `Apakah ada biaya lain yang ditagih tiap bulan, misalnya listrik, air, atau sampah?` | `Tidak ada. Listrik, air, dan sampah dulu masih bersama, sekarang sudah dibayar masing-masing penyewa.` |
+| 8 | `Pernah ada penyewa yang membayar sebagian dulu, lalu sisanya menyusul? Bagaimana dicatat?` | `Pernah. Tidak dicatat, hanya diingat; kalau sudah telat sekali baru ditanyakan lagi.` |
+| 9 | `Bulan lalu dari 6 unit, berapa yang bayarnya lewat dari tanggal? Terus jatuh tempo 6 unit itu tanggal berapa aja?` | `Bulan lalu cuma 1 unit yang telat bayar, 5 unit lainnya bayar tepat waktu. Tanggal jatuh tempo tiap unit tidak disebutkan satu per satu.` |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "`Yang nyewa cuma diinget aja udah bayar apa belomnya. Belom ada catetan apa kuitansi.`"
 
 #### N2
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | `Penyewa unit tipe 3 petak` |
+| Hubungan dengan kasus | `Penyewa yang membayar sewa bulanan ke N1` |
+| Cara dan lama | `Tatap muka, 15 menit` |
+| Izin | `ya (lisan)` |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | `Sudah berapa lama tinggal di sini, dan tiap bulan bayar tanggal berapa?` | `Sekitar 2 tahun. Biasanya bayar tanggal 4.` |
+| 2 | `Biasanya bayar dengan cara apa, tunai atau transfer?` | `Uang tunai, diberikan langsung ke anak pemilik.` |
+| 3 | `Setelah bayar, biasanya mendapat bukti apa? Misalnya kuitansi, chat, atau tidak ada?` | `Tidak ada kuitansi atau lainnya. Paling-paling chat bahwa uang sudah diterima.` |
+| 4 | `Pernah ditanya atau ditagih lagi padahal sudah bayar? Kalau pernah, bagaimana kejadiannya?` | `Pernah. Sudah bayar ke anak pemilik, tetapi anak pemilik belum memberi tahu, jadi masih ditagih. Setelah dijelaskan, tidak ditagih lagi.` |
+| 5 | `Bagaimana Anda tahu berapa yang harus dibayar bulan ini? Apakah jumlahnya selalu sama?` | `Jumlahnya sama sejak awal tinggal.` |
+| 6 | `Pernah membayar lewat dari tanggalnya? Kalau pernah, waktu itu ada aturan tambahan atau denda dari pemilik?` | `Pernah lewat, tetapi membayar dengan jumlah biasa, tanpa denda.` |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "`Saya udah bayar tapi masih ditagih, ternyata anaknya belom bilang kalo saya udah bayar.`"
 
 #### N3
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | `Penyewa unit tipe 1 petak` |
+| Hubungan dengan kasus | `Penyewa yang membayar sewa bulanan ke N1` |
+| Cara dan lama | `Tatap muka, 15 menit` |
+| Izin | `ya (lisan)` |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | `Sudah berapa lama tinggal di sini, dan tiap bulan bayar tanggal berapa?` | `Sudah lebih dari 10 tahun. Bayar di awal bulan, tanggal 3.` |
+| 2 | `Biasanya bayar dengan cara apa, tunai atau transfer?` | `Tunai, karena rumahnya dekat. Pemilik sudah kenal dan tahu tanggalnya.` |
+| 3 | `Setelah bayar, biasanya mendapat bukti apa? Misalnya kuitansi, chat, atau tidak ada?` | `Tidak ada, hanya lisan. Tidak punya WA pemilik dan kalau ada keperluan langsung bicara dengan pemilik.` |
+| 4 | `Pernah ditanya atau ditagih lagi padahal sudah bayar? Kalau pernah, bagaimana kejadiannya?` | `Tidak pernah.` |
+| 5 | `Bagaimana Anda tahu berapa yang harus dibayar bulan ini? Apakah jumlahnya selalu sama?` | `Jumlahnya sama. Kalau harga naik, diberi tahu dulu dan baru berlaku bulan berikutnya. Dalam 10 tahun lebih hanya naik sedikit.` |
+| 6 | `Pernah membayar lewat dari tanggalnya? Kalau pernah, waktu itu ada aturan tambahan atau denda dari pemilik?` | `Tidak pernah telat dan tidak pernah diberi tahu soal denda.` |
 
-Kutipan langsung: "`<isi>`"
-
-### 5.3B Transaksi (hapus bagian ini kalau memakai Jalur A)
-
-Ganti judul kolom sesuai kasusmu. Minimal 5 kolom; tambah kolom kalau perlu.
-
-| Kode | `<kolom 1>` | `<kolom 2>` | `<kolom 3>` | `<kolom 4>` | `<kolom 5>` |
-|---|---|---|---|---|---|
-| T01 | | | | | |
-| T02 | | | | | |
-| T03 | | | | | |
-| T04 | | | | | |
-| T05 | | | | | |
-| T06 | | | | | |
-| T07 | | | | | |
-| T08 | | | | | |
-| T09 | | | | | |
-| T10 | | | | | |
-| T11 | | | | | |
-| T12 | | | | | |
-| T13 | | | | | |
-| T14 | | | | | |
-| T15 | | | | | |
-| T16 | | | | | |
-| T17 | | | | | |
-| T18 | | | | | |
-| T19 | | | | | |
-| T20 | | | | | |
+Kutipan langsung: "`Engga ada, cuma lewat lisan doang.`"
 
 ### 5.4 Temuan awal
 
 | Kode | Temuan | Bukti |
 |---|---|---|
-| TA1 | `<isi>` | `<isi: kode N atau T>` |
-| TA2 | `<isi>` | `<isi>` |
-| TA3 | `<isi>` | `<isi>` |
+| TA1 | `Pembayaran sewa tidak punya bukti tertulis: tidak ada buku catatan atau kuitansi; status bayar hanya diingat, kadang dilihat dari chat WA, dan ada penyewa yang tidak punya WA.` | `N1 (no. 3, 8), N2 (no. 3), N3 (no. 3)` |
+| TA2 | `Tanggal jatuh tempo berbeda-beda per unit, mengikuti tanggal penyewa masuk (tanggal 3, 4, tengah bulan, 28), dan besar sewa mengikuti tipe unit (1 petak Rp500.000, 3 petak Rp1.000.000).` | `N1 (no. 1, 2), N2 (no. 1), N3 (no. 1)` |
+| TA3 | `Uang sewa bisa diterima oleh orang selain pemilik (anak pemilik); kalau tidak diteruskan informasinya, penyewa yang sudah bayar ditagih lagi.` | `N1 (no. 6), N2 (no. 2, 4)` |
+| TA4 | `Keterlambatan bayar terjadi (2 sampai 3 hari, pernah sampai seminggu) dan pembayaran sebagian pernah terjadi, tetapi belum ada aturan denda; penagihan hanya lewat WA atau ditanya langsung.` | `N1 (no. 4, 5, 8), N2 (no. 6), N3 (no. 6)` |
