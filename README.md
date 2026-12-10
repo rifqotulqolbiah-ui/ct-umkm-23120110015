@@ -16,7 +16,7 @@
 | Jenis UMKM | `Kos-kosan` |
 | Kelompok kasus | `Member, tagihan & loyalitas` |
 | Masalah utama (bank kasus) | `Tagihan bulanan & status bayar tidak rapi` |
-| Masalah utama (kalimatku) | `Masalah utama yang dialami adalah pencatatan sewa bulanan belum rapi dan belum tercatat lewat buku atau nota, sehingga sulit memastikan siapa yang sudah lunas dan belum lunas, serta berapa tagihan yang seharusnya dibayar tiap unit` |
+| Masalah utama (kalimatku) | `Pemilik kontrakan sulit memastikan unit mana yang sudah lunas dan belum lunas serta berapa tagihan yang seharusnya dibayar tiap unit, setiap kali tiba tanggal jatuh tempo sewa masing-masing unit itu mengikuti tanggal penyewa pertama masuk, karena pembayaran sewa tidak dicatat di buku atau nota.` |
 | Tantangan Bonus | `Denda keterlambatan otomatis berdasarkan jumlah hari telat` |
 
 ## 3. Data lapangan: rencana dan realisasi
@@ -25,9 +25,9 @@ Jalur yang saya pilih: `narasumber`
 
 | Kode | Siapa (Peran) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
-| N1 | `Pemilik dan Pengelola` | `UMKM sejenis kasus saya` | `tatap muka, PTS−4` | `belum` |
-| N2 | `Penghuni unit tipe 3 petak` | `Penghuni` | `tatap muka, PTS−4` | `belum` |
-| N3 | `Penghuni unit 1 petak` | `Penghuni` | `tatap muka, PTS−4` | `belum` |
+| N1 | `Pemilik dan Pengelola` | `Pemilik kontrakan petak, usaha sewa bulanan sejenis kos-kosan yang menagih dan mencatat pembayaran` | `tatap muka, PTS−4` | `belum` |
+| N2 | `Penyewa unit` | `Penyewa unit 3 petak yang membayar sewa bulanan ke N1` | `tatap muka, PTS−4` | `belum` |
+| N3 | `Penyewa unit` | `Penyewa unit 1 petak yang membayar sewa bulanan ke N1` | `tatap muka, PTS−4` | `belum` |
 
 ## 4. Tautan
 
