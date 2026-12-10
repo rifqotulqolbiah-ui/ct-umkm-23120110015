@@ -126,6 +126,6 @@ flowchart TD
 
 | Cabang tingkat 1 | Bukti dari `01` |
 |---|---|
-| 1. `Data unit dan penyewa` | `N1 no. 1: 6 unit, tipe 1 petak Rp500.000 dan 3 petak Rp1.000.000. N1 no. 2, N2 no. 1, N3 no. 1: tanggal bayar berbeda tiap penyewa (tanggal 3, 4, 28).` |
-| 2. `Tagihan bulanan` | `N1 no. 9: bulan lalu 1 dari 6 unit telat bayar. N1 no. 5: ada yang lewat seminggu dan hanya ditagih lewat WA. N2 no. 5, N3 no. 5: jumlah sewa tetap tiap bulan.` |
-| 3. `Penerimaan dan status pembayaran` | `N1 no. 3: status bayar hanya diingat, tanpa catatan. N1 no. 6 dan N2 no. 4: penyewa sudah bayar ke anak pemilik tapi masih ditagih. N1 no. 8: pembayaran sebagian tidak dicatat.` |
+| 1. `Data unit dan penyewa` | `N1 no. 1: 6 unit, tipe 1 petak Rp500.000 dan 3 petak Rp1.000.000. N1 no. 2, N2 no. 1, N3 no. 1, N4 no. 1: tanggal bayar berbeda tiap penyewa (tanggal 3, 4, 15, 28).` |
+| 2. `Tagihan bulanan` | `N1 no. 9: bulan lalu 1 dari 6 unit telat bayar. N1 no. 5: ada yang lewat seminggu dan hanya ditagih lewat WA. N2 no. 5, N3 no. 5, N4 no. 5: jumlah sewa tetap tiap bulan.` |
+| 3. `Penerimaan dan status pembayaran` | `N1 no. 3, N4 no. 3: tidak ada catatan atau bukti bayar. N1 no. 6 dan N2 no. 4: penyewa sudah bayar ke anak pemilik tapi masih ditagih. N1 no. 8: pembayaran sebagian tidak dicatat.` |

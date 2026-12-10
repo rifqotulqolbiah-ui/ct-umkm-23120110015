@@ -143,7 +143,7 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 ### 5.2 Sumber dan izin
 
-`Data didapat dari wawancara langsung dengan 3 narasumber pada minggu PTS−4. Narasumber yaitu pemilik dan pengelola kontrakan petak keluarga (N1), serta dua penyewa di kontrakan yang sama (N2 dan N3). Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk tugas kuliah dan ditulis di internet tanpa nama, nomor HP, atau alamat. Ketiganya memberi izin lisan`
+`Data didapat dari wawancara langsung dengan 4 narasumber pada minggu PTS−4. Namun wawancara pada N4 dilakukan menyusul. Narasumber yaitu pemilik dan pengelola kontrakan petak keluarga (N1), serta tiga penyewa di kontrakan yang sama (N2, N3, dan N4). Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk tugas kuliah dan ditulis di internet tanpa nama, nomor HP, atau alamat. Ketiganya memberi izin lisan`
 
 ### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)
 
@@ -210,11 +210,31 @@ Kutipan langsung: "`Saya udah bayar tapi masih ditagih, ternyata anaknya belom b
 
 Kutipan langsung: "`Engga ada, cuma lewat lisan doang.`"
 
+#### N4
+
+| | |
+|---|---|
+| Peran | `Penyewa unit tipe 3 petak` |
+| Hubungan dengan kasus | `Penyewa yang membayar sewa bulanan ke N1` |
+| Cara dan lama | `Tatap muka, 10 menit` |
+| Izin | `ya (lisan)` |
+
+| No | Pertanyaan | Jawaban ringkas |
+|---|---|---|
+| 1 | `Sudah berapa lama tinggal di sini, dan tiap bulan bayar tanggal berapa?` | `Sekitar 1 tahun. Masuk tanggal 15, jadi setiap bulan bayar di tanggal yang sama.` |
+| 2 | `Biasanya bayar dengan cara apa, tunai atau transfer?` | `Bayar langsung ke pemilik.` |
+| 3 | `Setelah bayar, biasanya mendapat bukti apa? Misalnya kuitansi, chat, atau tidak ada?` | `Tidak pernah diberi bukti. Tidak lewat WA juga karena tidak punya WA pemilik.` |
+| 4 | `Pernah ditanya atau ditagih lagi padahal sudah bayar? Kalau pernah, bagaimana kejadiannya?` | `Belum pernah, pemilik selalu ingat.` |
+| 5 | `Bagaimana Anda tahu berapa yang harus dibayar bulan ini? Apakah jumlahnya selalu sama?` | `Sejak awal harganya Rp1.000.000.` |
+| 6 | `Pernah membayar lewat dari tanggalnya? Kalau pernah, waktu itu ada aturan tambahan atau denda dari pemilik?` | `Belum pernah telat dan tidak pernah mendengar ada denda.` |
+
+Kutipan langsung: "`Kalo bayar seinget aku ga pernah dikasih bukti. Ga pernah lewat wa juga soalnya aku juga ga punya nomornya`"
+
 ### 5.4 Temuan awal
 
 | Kode | Temuan | Bukti |
 |---|---|---|
-| TA1 | `Pembayaran sewa tidak punya bukti tertulis: tidak ada buku catatan atau kuitansi; status bayar hanya diingat, kadang dilihat dari chat WA, dan ada penyewa yang tidak punya WA.` | `N1 (no. 3, 8), N2 (no. 3), N3 (no. 3)` |
-| TA2 | `Tanggal jatuh tempo berbeda-beda per unit, mengikuti tanggal penyewa masuk (tanggal 3, 4, tengah bulan, 28), dan besar sewa mengikuti tipe unit (1 petak Rp500.000, 3 petak Rp1.000.000).` | `N1 (no. 1, 2), N2 (no. 1), N3 (no. 1)` |
+| TA1 | `Pembayaran sewa tidak punya bukti tertulis: tidak ada buku catatan atau kuitansi; status bayar hanya diingat, kadang dilihat dari chat WA, dan ada penyewa yang tidak punya WA.` | `N1 (no. 3, 8), N2 (no. 3), N3 (no. 3), N4 (no. 3)` |
+| TA2 | `Tanggal jatuh tempo berbeda-beda per unit, mengikuti tanggal penyewa masuk (tanggal 3, 4, tengah bulan, 28), dan besar sewa mengikuti tipe unit (1 petak Rp500.000, 3 petak Rp1.000.000).` | `N1 (no. 1, 2), N2 (no. 1), N3 (no. 1), N4 (no. 1)` |
 | TA3 | `Uang sewa bisa diterima oleh orang selain pemilik (anak pemilik); kalau tidak diteruskan informasinya, penyewa yang sudah bayar ditagih lagi.` | `N1 (no. 6), N2 (no. 2, 4)` |
-| TA4 | `Keterlambatan bayar terjadi (2 sampai 3 hari, pernah sampai seminggu) dan pembayaran sebagian pernah terjadi, tetapi belum ada aturan denda; penagihan hanya lewat WA atau ditanya langsung.` | `N1 (no. 4, 5, 8), N2 (no. 6), N3 (no. 6)` |
+| TA4 | `Keterlambatan bayar terjadi (2 sampai 3 hari, pernah sampai seminggu) dan pembayaran sebagian pernah terjadi, tetapi belum ada aturan denda; penagihan hanya lewat WA atau ditanya langsung.` | `N1 (no. 4, 5, 8), N2 (no. 6), N3 (no. 6), N4 (no. 6)` |
