@@ -1,4 +1,4 @@
-# `Kontrakan Petak Bapak Asman: Pencatat Tagihan dan Status Bayar`
+# `Kontrakan Petak Keluarga: Pencatat Tagihan dan Status Bayar`
 
 ## 1. Identitas
 
@@ -21,77 +21,13 @@
 
 ## 3. Data lapangan: rencana dan realisasi
 
-Contoh pengisian [`docs/01-data-lapangan.md`](docs/01-data-lapangan.md).
-
 Jalur yang saya pilih: `narasumber`
 
 | Kode | Siapa (Peran) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
 | N1 | `Pemilik dan Pengelola` | `UMKM sejenis kasus saya` | `tatap muka, PTS−4` | `belum` |
-| N2 | `Penghuni unit tipe 3 petak` | `Penghuni` | `tatap muka, PTS-4` | `belum` |
-| N3 | `Penghuni unit 1 petak` | `Penghuni` | `tatap muka, PTS-4` | `belum` |
-
-Sumber dan izin: `Data berasal dari tiga narasumber yang terlibat langsung dengan kontrakan petak keluarga saya (sekitar 6 penghuni, dua tipe unit): satu pengelola (N1) dan dua penghuni (N2 dan N3). Data diambil pada minggu PTS−4 lewat wawancara tatap muka dan chat WhatsApp. Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk tugas kuliah dan akan tampil di internet tanpa nama. Izin dilakukan secara lisan. Nama, nomor HP, dan alamat narasumber tidak dicatat`
-
-### 3A Narasumber
-
-#### N1
-
-| | |
-|---|---|
-| Peran | `Pemilik dan pengelola` |
-| Hubungan dengan kasus | `Pemilik dan pengelola kontrakan petak dengan sekitar 6 penghuni dan dua tipe unit (3 petak dan 1 petak). Usahanya sejenis dengan kasus No. 10 (kos-kosan) dan menghadapi masalah yang sama, yaitu pencatatan tagihan dan status bayar` |
-| Cara dan lama | `Tatap muka. dengan durasi sekitar 15-20 menit` |
-| Izin | `ya (lisan)` |
-
-| No | Pertanyaan | Jawaban ringkas |
-|---|---|---|
-| 1 | `Bulan lalu, siapa saja yang sudah bayar dan tanggal berapa? Dari mana ibu tahu?` | `Sudah bayar semua. Setiap penyewa tanggal bayarnya berbeda sesuai tanggal mereka masuk. Tahu hanya berdasarkan ingatan` |
-| 2 | `Kapan terakhir ada penghuni yang telat bayar?` | `Bulan lalu. Ketelatan pembayaran biasanya penyewa meminta seminggu waktu tambahan` |
-| 3 | `Waktu itu apa yang ibu lakukan, dan berapa hari sampai dibayar?` | `Yang dilakukan adalah menagih lewat WA. Biasanya penyewa meminta waktu tambahan seminggu, tapi kadang juga bisa lebih sesuai kondisi penyewa` |
-| 4 | `Pernah ibu lupa apakah seseorang sudah bayar? Kapan terakhir dan bagaimana menyelesaikannya?` | `Tidak pernah. Karena unit juga belum banyak jadi masih bisa dihapal manual` |
-| 5 | `Sekarang pembayaran dicatat di mana? Boleh saya lihat?` | `Saat ini hanya melalui ingatan dan tidak ada catatan resmi` |
-| 6 | `Sebulan terakhir, berapa kali ibu menagih penghuni?` | `Hanya sekali` |
-
-Kutipan langsung: "`<isi>`"
-
-#### N2
-
-| | |
-|---|---|
-| Peran | `Penghuni` |
-| Hubungan dengan kasus | `Penghuni kontrakan petak 3 yang tagihannya belum tercatat rapi` |
-| Cara dan lama | `Tatap muka, durasi sekitar 15 menit` |
-| Izin | `ya (lisan)` |
-
-| No | Pertanyaan | Jawaban ringkas |
-|---|---|---|
-| 1 | `Bulan lalu, kamu bayar tanggal berapa dan lewat apa (tunai atau transfer)?` | `<isi>` |
-| 2 | `Kapan terakhir kamu telat bayar atau lupa? Apa yang terjadi?` | `<isi>` |
-| 3 | `Pernah ada salah paham soal sudah bayar atau belum?` | `<isi>` |
-| 4 | `Setelah bayar, kamu dapat bukti apa?` | `<isi>` |
-| 5 | `Kapan terakhir pemilik menagih kamu, dan lewat apa?` | `<isi>` |
-
-Kutipan langsung: "`<isi>`"
-
-#### N3
-
-| | |
-|---|---|
-| Peran | `Penghuni` |
-| Hubungan dengan kasus | `Penghuni kontrakan petak 1 yang tagihannya belum tercatat rapi` |
-| Cara dan lama | `Tatap muka, durasi sekitar 15 menit` |
-| Izin | `ya (lisan)` |
-
-| No | Pertanyaan | Jawaban ringkas |
-|---|---|---|
-| 1 | `Bulan lalu, kamu bayar tanggal berapa dan lewat apa (tunai atau transfer)?` | `<isi>` |
-| 2 | `Kapan terakhir kamu telat bayar atau lupa? Apa yang terjadi?` | `<isi>` |
-| 3 | `Pernah ada salah paham soal sudah bayar atau belum?` | `<isi>` |
-| 4 | `Setelah bayar, kamu dapat bukti apa?` | `<isi>` |
-| 5 | `Kapan terakhir pemilik menagih kamu, dan lewat apa?` | `<isi>` |
-
-Kutipan langsung: "`<isi>`"
+| N2 | `Penghuni unit tipe 3 petak` | `Penghuni` | `tatap muka, PTS−4` | `belum` |
+| N3 | `Penghuni unit 1 petak` | `Penghuni` | `tatap muka, PTS−4` | `belum` |
 
 ## 4. Tautan
 
