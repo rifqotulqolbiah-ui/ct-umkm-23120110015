@@ -143,7 +143,7 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 ### 5.2 Sumber dan izin
 
-`Data didapat dari wawancara langsung dengan 4 narasumber pada minggu PTS−4. Namun wawancara pada N4 dilakukan menyusul. Narasumber yaitu pemilik dan pengelola kontrakan petak keluarga (N1), serta tiga penyewa di kontrakan yang sama (N2, N3, dan N4). Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk tugas kuliah dan ditulis di internet tanpa nama, nomor HP, atau alamat. Ketiganya memberi izin lisan`
+`Data didapat dari wawancara langsung dengan 4 narasumber pada minggu PTS−4. Namun wawancara pada N4 dilakukan menyusul. Narasumber yaitu pemilik dan pengelola kontrakan petak keluarga (N1), serta tiga penyewa di kontrakan yang sama (N2, N3, dan N4). Setiap narasumber diberi tahu bahwa jawabannya dipakai untuk tugas kuliah dan ditulis di internet tanpa nama, nomor HP, atau alamat. Keempatnya memberi izin lisan`
 
 ### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)
 

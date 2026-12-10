@@ -165,9 +165,9 @@ Salin blok di bawah ini untuk setiap entri. Nomori berurutan (J01, J02, dan sete
 
 **Ringkasan jawaban AI:** `AI memberi kalimat pembuka untuk meminta izin, 8 pertanyaan untuk pemilik (N1), dan 6 pertanyaan yang sama untuk dua penyewa (N2 dan N3). Pertanyaannya menanyakan kejadian yang sudah terjadi, misalnya pernah ditagih padahal sudah bayar. AI juga menyarankan tidak menanyakan alasan telat bayar dan tidak menyebut nama penghuni. Pertanyaan N1 no. 7 menanyakan apakah ada tagihan lain tiap bulan, seperti listrik, air, atau sampah.`
 
-**Penilaian saya:** `kurang`
+**Penilaian saya:** `baik`
 
-**Koreksi & alasan:** `Sebagian besar pertanyaan bisa dipakai, tetapi pertanyaan N1 no. 7 menganggap tagihan bulanan bisa berisi listrik, air, atau sampah. Kenyataannya tagihan bulanan hanya uang sewa. Bukti: jawaban N1 no. 7 ("Listrik, air, dan sampah dulu masih bersama, sekarang sudah dibayar masing-masing penyewa") dan N3 no. 1 di docs/01-data-lapangan.md. Selain itu, jawaban N1 no. 4 belum memberi angka pasti, jadi saya menambah pertanyaan N1 no. 9 dan mendapat jawaban 1 dari 6 unit telat bayar bulan lalu. Koreksi akan dipakai di docs/03-pattern-abstraction.md: listrik, air, dan sampah masuk daftar 5.3 (yang sengaja diabaikan), dan tagihan di model data hanya berisi uang sewa.`
+**Koreksi & alasan:** `Sebagian besar pertanyaan bisa dipakai, tetapi pertanyaan N1 no. 7 menganggap tagihan bulanan bisa berisi listrik, air, atau sampah. Kenyataannya tagihan bulanan hanya uang sewa. Bukti: jawaban N1 no. 7 ("Listrik, air, dan sampah dulu masih bersama, sekarang sudah dibayar masing-masing penyewa"). Selain itu, jawaban N1 no. 4 belum memberi angka pasti, jadi saya menambah pertanyaan N1 no. 9 dan mendapat jawaban 1 dari 6 unit telat bayar bulan lalu. Koreksi dipakai di docs/03-pattern-abstraction.md: listrik, air, dan sampah masuk daftar 5.3 (yang sengaja diabaikan), dan tagihan di model data hanya berisi uang sewa.`
 
 **Pilar CT:** `Pattern Recognition`
 

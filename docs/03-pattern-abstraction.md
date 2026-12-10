@@ -128,44 +128,65 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Kode | Pola | Hitungan ("x dari y") | Bukti | Akibat untuk desain |
 |---|---|---|---|---|
-| P1 | `<isi>` | `<isi>` | `<isi: kode N atau T>` | `<isi: FW, atribut, atau aturan>` |
-| P2 | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| P3 | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
+| P1 | `Tidak ada bukti atau catatan resmi bahwa penyewa sudah membayar, pemilik hanya mengandalkan ingatan.` | `3 dari 4 narasumber` | `N1 no. 3, N3 no. 3, N4 no. 3` | `Setiap pembayaran dicatat di aplikasi sebagai tagihan dengan atribut status dan tglBayar (FW3).` |
+| P2 | `Tidak ada sanksi atau denda untuk penyewa yang telat bayar, walaupun keterlambatan terjadi.` | `3 dari 3 penyewa menyatakan tidak ada atau tidak pernah mendengar soal denda, 1 dari 6 unit telat bulan lalu` | `N2 no. 6, N3 no. 6, N4 no. 6, N1 no. 9` | `Aturan denda belum ada, jadi besar denda per hari ditentukan pemilik lewat atribut dendaPerHari (Bonus).` |
+| P3 | `Tidak semua penyewa punya nomor WA pemilik, sehingga komunikasi dilakukan langsung.` | `2 dari 3 penyewa tidak punya WA pemilik` | `N3 no. 3, N4 no. 3 (N2 no. 3 lewat chat)` | `Status bayar dicatat di aplikasi oleh pemilik, tidak bergantung pada chat WA (FW3). Pengingat lewat WA diabaikan.` |
+| P4 | `Penyewa membayar langsung dengan bertemu pemilik atau anak pemilik, bukan lewat transfer.` | `3 dari 3 penyewa` | `N2 no. 2, N3 no. 2, N4 no. 2` | `Aplikasi tidak memerlukan pembayaran online; saat uang diterima, pemilik mencatat siapa yang menerima lewat atribut diterimaOleh (FW3).` |
 
 ### 5.2 Model data
 
-Diagram (dianjurkan). Ganti nama entitas dan atribut:
-
 ```mermaid
 erDiagram
-    ENTITAS_A ||--o{ ENTITAS_B : "isi hubungan"
-    ENTITAS_A {
-        string kodeA PK
-        string atribut2
-        int atribut3
+    UNIT ||--o{ TAGIHAN : "punya"
+    UNIT {
+        string kodeUnit PK "U-04"
+        string tipe "1 petak atau 3 petak"
+        int hargaSewa "1000000"
+        string panggilanPenyewa "Mba A"
+        date tglMasuk "15 Desember 2025"
     }
-    ENTITAS_B {
-        string kodeB PK
-        string kodeA
-        date atribut3
+    TAGIHAN {
+        string kodeTagihan PK "kodeUnit + bulan, U-04-2026-12"
+        string kodeUnit "U-04"
+        string bulan "2026-12"
+        date jatuhTempo "15 Desember 2026"
+        int jumlah "1000000"
+        string status "belum, sebagian, atau lunas"
+        int jumlahDibayar "500000"
+        date tglBayar "17 Desember 2026"
+        string diterimaOleh "pemilik atau anak pemilik"
+        int dendaPerHari "0"
     }
 ```
 
-Hubungan antarentitas (satu kalimat): `<isi>`
+Hubungan antarentitas (satu kalimat): `Satu unit punya banyak tagihan (satu tagihan setiap bulan), dan setiap tagihan milik tepat satu unit.`
 
 | Entitas | Atribut | Tipe | Contoh nilai | Dipakai oleh |
 |---|---|---|---|---|
-| `<isi>` | `<isi>` (PK) | `<isi>` | `<isi>` | `<isi: FW, Bonus, atau pola>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` (PK) | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
+| `UNIT` | `kodeUnit` (PK) | `teks` | `U-04` | `FW1, FW2, FW3` |
+| `UNIT` | `tipe` | `teks` | `3 petak` (pilihan: `1 petak`, `3 petak`) | `FW1` |
+| `UNIT` | `hargaSewa` | `angka` | `1000000` | `FW1, FW2` |
+| `UNIT` | `panggilanPenyewa` | `teks` | `Mba A` | `FW1, FW3` |
+| `UNIT` | `tglMasuk` | `tanggal` | `15 Desember 2025` | `FW1, FW2` |
+| `TAGIHAN` | `kodeTagihan` (PK) | `teks` | `U-04-2026-12` | `FW2, FW3` |
+| `TAGIHAN` | `kodeUnit` | `teks` | `U-04` | `FW2, FW3` |
+| `TAGIHAN` | `bulan` | `teks` | `2026-12` | `FW2` |
+| `TAGIHAN` | `jatuhTempo` | `tanggal` | `15 Desember 2026` | `FW2, Bonus` |
+| `TAGIHAN` | `jumlah` | `angka` | `1000000` | `FW2` |
+| `TAGIHAN` | `status` | `teks` | `sebagian` (pilihan: `belum`, `sebagian`, `lunas`) | `FW3, P1` |
+| `TAGIHAN` | `jumlahDibayar` | `angka` | `500000` | `FW3` |
+| `TAGIHAN` | `tglBayar` | `tanggal` | `17 Desember 2026` | `FW3, Bonus, P1` |
+| `TAGIHAN` | `diterimaOleh` | `teks` | `anak pemilik` (pilihan: `pemilik`, `anak pemilik`) | `FW3, P4` |
+| `TAGIHAN` | `dendaPerHari` | `angka` | `0` (belum ada aturan, ditentukan pemilik) | `Bonus, P2` |
+
+Harga sewa mengikuti tipe unit: `1 petak` Rp500.000 per bulan, `3 petak` Rp1.000.000 per bulan. Nama penyewa pada contoh adalah samaran. Nilai cicilan pada contoh hanya ilustrasi.
 
 ### 5.3 Yang sengaja diabaikan
 
 | Hal | Alasan (tunjuk data, pola, atau FW) |
 |---|---|
-| `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` |
+| `Tagihan listrik, air, dan sampah` | `Tidak ditagih pemilik; sudah dibayar masing-masing penyewa (N1 no. 7). Tagihan di aplikasi hanya uang sewa.` |
+| `Pembayaran online dan bukti transfer` | `P4: 3 dari 3 penyewa membayar langsung. Cukup dicatat status, tglBayar, dan diterimaOleh (FW3).` |
+| `Pengingat atau kirim tagihan lewat WA` | `P3: 2 dari 3 penyewa tidak punya WA pemilik, jadi fitur WA tidak bisa dipakai semua penyewa.` |
+| `Riwayat tiap cicilan` | `Cicilan pernah terjadi (N1 no. 8), tetapi FW3 cukup membaca total jumlahDibayar. tglBayar dan diterimaOleh hanya menyimpan pembayaran terakhir.` |
+| `Nama lengkap dan nomor HP penyewa` | `Tidak dibaca FW1 sampai FW3 dan termasuk data pribadi. panggilanPenyewa sudah cukup untuk mengenali penyewa.` |
