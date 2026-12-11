@@ -141,50 +141,177 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 Salin blok FW di bawah ini sekali untuk setiap FW. Nomori kasus tepi berurutan di seluruh file (K1, K2, dan seterusnya). Uji tangan ditulis sekali saja, di bagian paling bawah.
 
-### FW1 · `<isi: nama fitur>`
+### FW1 · Data kamar & penghuni
 
-**Input:** `<isi: nama atribut dari 03 dan tipenya>`
-**Output:** `<isi: hasil dan pesan galat>`
-
-**Flowchart**
+**Input:** `kodeUnit`, `tipe` (1 petak / 3 petak), `hargaSewa`, `panggilanPenyewa`, `tglMasuk`
+**Output:** data UNIT tersimpan, atau galat.
 
 ```mermaid
+%%{init: {'flowchart': {'curve': 'step', 'nodeSpacing': 40, 'rankSpacing': 50}}}%%
 flowchart TD
-    S(["Mulai"]) --> I["isi: baca input"]
-    I --> D1{"isi: keputusan?"}
-    D1 -- "Ya" --> A1["isi: langkah"]
-    D1 -- "Tidak" --> A2["isi: langkah"]
-    A1 --> X(["Selesai"])
-    A2 --> X
+    S(["Mulai"]) --> I["Baca semua input"]
+    I --> D1{"Ada data kosong?"}
+    D1 -- "YA" --> E1["Galat: Data belum lengkap"]
+    D1 -- "TIDAK" --> D2{"kodeUnit sudah ada?"}
+    D2 -- "YA" --> E2["Galat: Kode unit sudah dipakai"]
+    D2 -- "TIDAK" --> D3{"tipe = 1 petak atau 3 petak?"}
+    D3 -- "TIDAK" --> E3["Galat: Tipe harus 1 petak atau 3 petak"]
+    D3 -- "YA" --> D4{"hargaSewa sesuai tipe?<br/>1 petak = 500000<br/>3 petak = 1000000"}
+    D4 -- "TIDAK" --> E4["Galat: Harga sewa tidak sesuai tipe"]
+    D4 -- "YA" --> A["Simpan UNIT baru"]
+    E1 --> X(["Selesai"])
+    E2 --> X
+    E3 --> X
+    E4 --> X
+    A --> X
+    classDef galat fill:#fde2e2,stroke:#c0392b,color:#000
+    class E1,E2,E3,E4 galat
 ```
-
-**Pseudocode**
 
 ```text
-NAMA_PROSES(input)
-  isi
+SIMPAN_UNIT(kodeUnit, tipe, hargaSewa, panggilanPenyewa, tglMasuk)
+  JIKA ada input kosong MAKA                     galat "Data belum lengkap"
+  JIKA kodeUnit sudah ada di UNIT MAKA           galat "Kode unit sudah dipakai"
+  JIKA tipe bukan "1 petak" / "3 petak" MAKA     galat "Tipe harus 1 petak atau 3 petak"
+  JIKA hargaSewa tidak sesuai tipe MAKA          galat "Harga sewa tidak sesuai tipe"
+  simpan UNIT baru
+  KEMBALIKAN "Data unit tersimpan"
 ```
-
-**Kasus tepi**
 
 | ID | Kasus | Hasil yang diharapkan | Sumber aturan |
 |---|---|---|---|
-| K1 | `<isi>` | `<isi>` | `<isi>` |
+| K1 | `kodeUnit` `U-04` sudah ada, lalu dipakai lagi | Galat "Kode unit sudah dipakai"; tidak disimpan | `kodeUnit` adalah PK di 5.2 |
+| K2 | `hargaSewa` = `0` | Galat "Harga sewa tidak sesuai tipe" | N1 no. 1: sewa Rp500.000 atau Rp1.000.000 |
+| K3 | `tipe` = `3 petak`, `hargaSewa` = `500000` | Galat "Harga sewa tidak sesuai tipe" | 5.2: harga mengikuti tipe |
 
-### FW2 · `<isi: nama fitur>`
+### FW2 · Tagihan bulanan
 
-`<isi: salin empat bagian seperti FW1>`
+**Input:** `kodeUnit`, `bulan` (contoh `2026-12`), data UNIT (`hargaSewa`, `tglMasuk`)
+**Output:** TAGIHAN baru (`status` = `belum`, `jumlahDibayar` = 0), atau galat.
 
-### FW3 · `<isi: nama fitur>`
+```mermaid
+%%{init: {'flowchart': {'curve': 'step', 'nodeSpacing': 40, 'rankSpacing': 50}}}%%
+flowchart TD
+    S(["Mulai"]) --> I["Baca kodeUnit dan bulan"]
+    I --> D1{"kodeUnit ada di UNIT?"}
+    D1 -- "TIDAK" --> E1["Galat: Unit tidak ditemukan"]
+    D1 -- "YA" --> K["kodeTagihan = kodeUnit + bulan"]
+    K --> D2{"kodeTagihan sudah ada?"}
+    D2 -- "YA" --> E2["Galat: Tagihan bulan ini sudah dibuat"]
+    D2 -- "TIDAK" --> H["hari = tanggal dari tglMasuk<br/>batas = jumlah hari dalam bulan"]
+    H --> D3{"hari lebih dari batas?"}
+    D3 -- "YA" --> H2["hari = batas"]
+    D3 -- "TIDAK" --> J["jatuhTempo = tanggal hari di bulan"]
+    H2 --> J
+    J --> T["jumlah = hargaSewa<br/>status = belum<br/>jumlahDibayar = 0<br/>dendaPerHari = 0"]
+    T --> O["Simpan TAGIHAN"]
+    E1 --> X(["Selesai"])
+    E2 --> X
+    O --> X
+    classDef galat fill:#fde2e2,stroke:#c0392b,color:#000
+    class E1,E2 galat
+```
 
-`<isi: salin empat bagian seperti FW1>`
+```text
+BUAT_TAGIHAN(kodeUnit, bulan)
+  JIKA kodeUnit tidak ada di UNIT MAKA           galat "Unit tidak ditemukan"
+  kodeTagihan ← kodeUnit + "-" + bulan
+  JIKA kodeTagihan sudah ada di TAGIHAN MAKA     galat "Tagihan bulan ini sudah dibuat"
+  hari  ← tanggal dari unit.tglMasuk
+  batas ← JUMLAH_HARI(bulan)
+  JIKA hari > batas MAKA hari ← batas
+  jatuhTempo ← TANGGAL(bulan, hari)
+  simpan TAGIHAN (kodeTagihan, kodeUnit, bulan, jatuhTempo,
+                  jumlah ← unit.hargaSewa, status ← "belum",
+                  jumlahDibayar ← 0, tglBayar ← kosong,
+                  diterimaOleh ← kosong, dendaPerHari ← 0)
+  KEMBALIKAN TAGIHAN
+```
 
-### Uji tangan: FW `<isi: nomor FW yang paling rumit>`
+| ID | Kasus | Hasil yang diharapkan | Sumber aturan |
+|---|---|---|---|
+| K4 | Masuk tanggal 31, tagihan Februari 2027 | `jatuhTempo` = 28 Februari 2027 | N1 no. 2, N4 no. 1: jatuh tempo mengikuti tanggal masuk |
+| K5 | Tagihan `U-04-2026-12` dibuat dua kali | Galat "Tagihan bulan ini sudah dibuat" | N1 no. 6, N2 no. 4 |
+| K6 | `hargaSewa` naik setelah tagihan dibuat | `jumlah` bulan ini tetap; harga baru mulai bulan depan | N3 no. 5 |
 
-Input yang dicoba: `<isi>`
+### FW3 · Status belum / sebagian / lunas
 
-| Langkah | `<variabel 1>` | `<variabel 2>` |
-|---|---|---|
-| `<isi>` | | |
+**Input:** `kodeTagihan`, `jumlahBayar` (nominal kali ini), `tglBayar`, `diterimaOleh` (pemilik / anak pemilik)
+**Output:** `jumlahDibayar` bertambah dan `status` menjadi `sebagian` atau `lunas`, atau galat.
 
-Output: `<isi>`
+```mermaid
+%%{init: {'flowchart': {'curve': 'step', 'nodeSpacing': 40, 'rankSpacing': 50}}}%%
+flowchart TD
+    S(["Mulai"]) --> I["Baca kodeTagihan, jumlahBayar,<br/>tglBayar, diterimaOleh"]
+    I --> D1{"kodeTagihan ada?"}
+    D1 -- "TIDAK" --> E1["Galat: Tagihan tidak ditemukan"]
+    D1 -- "YA" --> D2{"status sudah lunas?"}
+    D2 -- "YA" --> E2["Galat: Tagihan sudah lunas"]
+    D2 -- "TIDAK" --> D3{"diterimaOleh kosong?"}
+    D3 -- "YA" --> E3["Galat: Isi siapa yang menerima uang"]
+    D3 -- "TIDAK" --> R["sisa = jumlah - jumlahDibayar"]
+    R --> D4{"jumlahBayar antara<br/>1 dan sisa?"}
+    D4 -- "TIDAK" --> E4["Galat: Jumlah bayar harus 1 sampai sisa tagihan"]
+    D4 -- "YA" --> A["jumlahDibayar = jumlahDibayar + jumlahBayar<br/>simpan tglBayar dan diterimaOleh"]
+    A --> D5{"jumlahDibayar = jumlah?"}
+    D5 -- "YA" --> L["status = lunas"]
+    D5 -- "TIDAK" --> P["status = sebagian"]
+    L --> O["Simpan TAGIHAN"]
+    P --> O
+    E1 --> X(["Selesai"])
+    E2 --> X
+    E3 --> X
+    E4 --> X
+    O --> X
+    classDef galat fill:#fde2e2,stroke:#c0392b,color:#000
+    class E1,E2,E3,E4 galat
+```
+
+```text
+CATAT_PEMBAYARAN(kodeTagihan, jumlahBayar, tglBayar, diterimaOleh)
+  JIKA kodeTagihan tidak ada di TAGIHAN MAKA     galat "Tagihan tidak ditemukan"
+  JIKA tagihan.status = "lunas" MAKA             galat "Tagihan sudah lunas"
+  JIKA diterimaOleh kosong MAKA                  galat "Isi siapa yang menerima uang"
+  sisa ← tagihan.jumlah - tagihan.jumlahDibayar
+  JIKA jumlahBayar <= 0 ATAU jumlahBayar > sisa MAKA
+                                                 galat "Jumlah bayar harus 1 sampai sisa tagihan"
+  tagihan.jumlahDibayar ← tagihan.jumlahDibayar + jumlahBayar
+  tagihan.tglBayar      ← tglBayar
+  tagihan.diterimaOleh  ← diterimaOleh
+  JIKA tagihan.jumlahDibayar = tagihan.jumlah MAKA
+    tagihan.status ← "lunas"
+  SELAIN ITU
+    tagihan.status ← "sebagian"
+  simpan tagihan
+  KEMBALIKAN status dan "dibayar X dari Y"
+```
+
+| ID | Kasus | Hasil yang diharapkan | Sumber aturan |
+|---|---|---|---|
+| K7 | Bayar `U-04-2026-12` yang sudah `lunas` | Galat "Tagihan sudah lunas"; data tidak berubah | P1, N2 no. 4 |
+| K8 | Uang diterima anak pemilik, `diterimaOleh` kosong | Galat "Isi siapa yang menerima uang" | P4, N1 no. 6 |
+| K9 | Tagihan 1000000, penyewa bayar 500000 | `jumlahDibayar` = 500000, `status` = `sebagian` | N1 no. 8: cicilan |
+| K10 | Lanjutan K9, bayar lagi 500000 | `jumlahDibayar` = 1000000, `status` = `lunas` | N1 no. 8; 5.3: riwayat cicilan tidak disimpan |
+| K11 | `jumlahBayar` = `0`, negatif, atau melebihi sisa | Galat "Jumlah bayar harus 1 sampai sisa tagihan" | Mencegah `jumlahDibayar` melebihi `jumlah` |
+
+### Uji tangan
+
+**FW2** (data fiktif): `U-01` (`1 petak`, `hargaSewa` 500000, `tglMasuk` 31 Januari 2026), `bulan` = `2027-02`.
+
+| Langkah | `hari` | `batas` | `jatuhTempo` | `jumlah` | `status` | `jumlahDibayar` |
+|---|---|---|---|---|---|---|
+| Unit ada, `kodeTagihan` = `U-01-2027-02` belum ada | | | | | | |
+| Ambil tanggal masuk dan hitung hari Februari 2027 | 31 | 28 | | | | |
+| `hari` > `batas`, jadi `hari` = 28 | 28 | 28 | 28 Februari 2027 | | | |
+| Salin harga dan isi nilai awal | 28 | 28 | 28 Februari 2027 | 500000 | belum | 0 |
+
+Output: TAGIHAN `U-01-2027-02`, `jatuhTempo` **28 Februari 2027**, `jumlah` 500000, `status` `belum`.
+
+**FW3 (cicilan)** (data fiktif): TAGIHAN `U-04-2026-12`, `jumlah` 1000000, awal `jumlahDibayar` 0 dan `status` `belum`.
+
+| Pembayaran | `jumlahBayar` | `sisa` | `jumlahDibayar` | `status` |
+|---|---|---|---|---|
+| 17 Des 2026, diterima anak pemilik | 500000 | 1000000 | 500000 | sebagian |
+| 24 Des 2026, diterima pemilik | 500000 | 500000 | 1000000 | lunas |
+
+Output akhir: `status` `lunas`, `jumlahDibayar` 1000000, `tglBayar` 24 Desember 2026, `diterimaOleh` pemilik.
