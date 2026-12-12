@@ -146,7 +146,7 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Fase | Jumlah entri | Kesalahan AI dikoreksi (kode entri) | Pilar CT yang tercakup |
 |---|---|---|---|
-| PTS | `3` | `J01, J02, J03` | `Pattern Recognition, Decomposition, Abstraction` |
+| PTS | `5` | `J02, J03, J04, J05` | `Pattern Recognition, Decomposition, Abstraction, Evaluation, Algorithm Design` |
 | PAS | `<isi>` | `<isi>` | `<isi>` |
 
 ### Fase PTS

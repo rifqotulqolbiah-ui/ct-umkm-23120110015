@@ -192,12 +192,12 @@ Semua angka adalah **batas bawah** ("minimal"), kecuali durasi video dan ukuran 
 
 | | |
 |---|---|
-| Tool AI yang saya pakai | `<isi: nama tool>` |
-| Saya pakai untuk | `<isi: misalnya menyusun pertanyaan wawancara, mengecek pseudocode, menulis kode awal FW2>` |
-| Tidak saya pakai untuk | `<isi: misalnya mengarang jawaban narasumber atau data transaksi>` |
-| Jumlah entri journal / kesalahan AI ditemukan | `<isi: misalnya 6 entri / 3 kesalahan>` |
+| Tool AI yang saya pakai | `Claude` |
+| Saya pakai untuk | `Menyusun pertanyaan wawancara, menyusun pohon masalah, merapikan pola dan model data, serta menyusun flowchart dan pseudocode FW1 sampai FW3` |
+| Tidak saya pakai untuk | `Mengarang jawaban narasumber (N1, N2, N3, dan N4)` |
+| Jumlah entri journal / kesalahan AI ditemukan | `5 entri / 4 kesalahan` |
 
-Pernyataan: `<isi: satu atau dua kalimatmu sendiri bahwa kamu memahami isi repo ini dan bisa menjelaskannya tanpa AI>`
+Pernyataan: `Saya memahami isi repo ini dan bisa menjelaskan data lapangan, pohon masalah, pola, model data, dan algoritmanya tanpa bantuan AI.`
 
 ## 12. Privasi
 
